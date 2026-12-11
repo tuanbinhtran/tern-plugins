@@ -1,0 +1,7 @@
+schema = 1
+id = "session-workspaces"
+name = "Session Workspaces"
+version = "0.1.0"
+description = "Groups sessions into named workspaces."
+icon = "layers"
+window = "window.luau"
