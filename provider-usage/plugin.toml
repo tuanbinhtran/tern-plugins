@@ -1,0 +1,7 @@
+schema = 1
+id = "provider-usage"
+name = "Provider Usage"
+version = "0.1.0"
+description = "Usage limits of the AI provider in use; click for every provider."
+icon = "gauge"
+window = "window.luau"
